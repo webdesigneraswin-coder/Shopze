@@ -1,0 +1,82 @@
+.cartitems{
+margin: 100px 170px;
+}
+.cartitems hr{
+    height: 3px;
+    background-color: #e2e2e2;
+    border: 0;
+}
+.cartitem-format-main{
+display: grid;
+align-items: center;gap: 75px;
+padding: 20px 0px;font-size: 18px;font-weight: 600;
+color: #454545;
+grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr;
+}
+.cartitems-format{
+font-size: 17px;font-weight: 500;
+
+}
+.rem{
+    width: 15px;
+    margin: 0 40px;
+}
+.carticon{
+height: 62px;
+}
+.cartitemquan{
+width: 64px;
+height: 50px;background-color: white;
+border: 2px solid #454545;
+}
+.cart-down{
+    display: flex;
+    margin: 100px 0px;
+}
+.total{
+    flex: 1;margin-right: 200px;
+    gap: 40px;
+    display: flex;
+    flex-direction: column;
+}
+.totalitem{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+.po{
+    width: 262px;
+    height: 58px;border: none;color: white;
+    background-color: #ff5a5a;
+    outline: none;font-weight: 600;
+    font-size: 16px;
+}
+.cartitems-promo{
+    flex:1 ;font-size: 16px;font-weight: 500;
+}
+.cartitems-promo p{
+
+    color: #555;
+}
+.promobox{
+width: 504px;
+    display: flex
+;
+    margin-top: 15px;
+    padding-left: 20px;
+    background-color: #cacaca;
+
+}
+.promobox input{
+    border: none;
+    font-size: 16px;outline: none;background: transparent;
+    width: 330px;
+    height: 50px;
+    border: none;
+}
+.promobox button{
+    width: 170px;
+    height: 58px;
+    font-size: 16px;
+    background-color: black;color: white;
+}

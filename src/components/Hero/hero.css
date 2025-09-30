@@ -1,0 +1,64 @@
+.hero {
+    height: 100vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22);
+    display: flex;
+
+}
+
+.heroleft {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 180px;
+    line-height: 1.1;
+}
+
+.heroleft h2 {
+    color: #090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.heroleft p {
+    color: #171717;
+    font-size: 87px;
+    font-weight: 700;
+}
+
+.handicon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.handicon img {
+    width: 105px;
+
+}
+
+.latestbutton  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+padding: 1vw 2vw;
+    width: 284px;
+    height: 200px;
+    border-radius: 75px;
+    margin-top: 30px;
+   
+    font-weight: 500;
+    color: white;
+    background: #ff4141;
+    font-size: 22px;
+    gap: 15px;
+}
+
+.heroright{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+}

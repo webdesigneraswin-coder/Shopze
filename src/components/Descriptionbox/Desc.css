@@ -1,0 +1,29 @@
+.descriptionbox{
+margin: 120px 170px;
+}
+.desc-box-nav{
+    display: flex;
+
+}
+.desc-nav-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 600;
+    width: 174px;
+    height: 70px;
+    border: 1px solid #d0d0d0;
+}
+.desc-nav-fade{
+    background: #fbfbfb;color: #454545;
+}
+.descboxdescbox{
+    display: flex;
+    padding: 48px;
+    padding-bottom: 70px;
+
+    gap: 25px;
+    border: 1px solid #d0d0d0 ;
+    flex-direction: column;
+}
